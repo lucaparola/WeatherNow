@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WeatherNow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-container">
+    <!-- Top Navigation Bar -->
+    <header>
+      <button class="logo-btn" onclick="window.location.reload()">WeatherNow</button>
+      <div class="nav-right">
+        <a href="#" class="active">Weather</a>
+      </div>
+    </header>
+
+    <main class="content-wrap">
+      <!-- Controls -->
+      <section id="controls">
+        <select id="citySelect">
+          <option value="Toronto, ON">Toronto</option>
+          <option value="Vaughan, ON">Vaughan</option>
+          <option value="Alliston, ON">Alliston</option>
+          <option value="Richmond Hill, ON">Richmond Hill</option>
+          <option value="Nobleton, ON">Nobleton</option>
+        </select>
+
+        <select id="unitToggle">
+          <option value="C">°C</option>
+          <option value="F">°F</option>
+        </select>
+
+        <button id="getWeatherBtn">Get Weather</button>
+      </section>
+
+      <!-- Weather Card -->
+      <section id="result">
+        <div class="temp">--°C</div>
+        <div class="condition">--</div>
+        <img src="" alt="" class="weather-icon" />
+      </section>
+
+      <!-- Recent Searches -->
+      <section id="history">
+        <h3>Recent Searches</h3>
+        <ul id="recentSearches"></ul>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      WeatherNow by Luca Parola | EST. 2026
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
